@@ -1,11 +1,41 @@
-- 👋 Hi, I’m @premgoni
-- 👀 I’m interested in Software Engineer 
-- 🌱 I’m currently learning Core Java Programming 
-- 💞️ I’m looking to collaborate on New Projects 
-- 📫 How to reach me premkumargoni01@gmail.com / 
-   Cell : 9353366758
+# Hi there 👋, I'm Prem Kumar Goni
 
-<!---
-premgoni/premgoni is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Software Engineer | Data Analytics Enthusiast | Amazon Associate
+
+🚀 Passionate about building software solutions and transforming data into actionable insights.
+
+### About Me
+- 💼 Currently working at Amazon
+- 🌱 Learning Core Java, SQL, Data Structures & Algorithms
+- 📊 Skilled in Excel Analytics, Power Query, Power Pivot, and DAX
+- 🔍 Interested in Software Development and Data Analytics
+- 🤝 Open to collaborating on Software Engineering and Analytics projects
+- 📫 Reach me at: premkumargoni01@gmail.com
+
+### Technical Skills
+- Java
+- SQL
+- Excel Analytics
+- Power Query
+- Power Pivot
+- DAX
+- Git & GitHub
+
+### Featured Projects
+#### 📊 Excel Sales Analytics
+- Customer Performance Analysis
+- Market Performance vs Target Analysis
+- P&L Reports by Fiscal Year and Market
+- Data Modeling using Power Pivot
+- Business Insights through DAX
+
+### GitHub Stats
+- Public Repositories
+- Continuous Learning
+- Open Source Contributions
+
+### Connect With Me
+- LinkedIn: linkedin.com/in/prem-kumar-goni-9833a6209
+- GitHub: github.com/premgoni
+
+"Success comes from consistent learning and continuous improvement."
