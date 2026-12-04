@@ -82,7 +82,7 @@
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: [Prem Kumar Goni](https://linkedin.com/in/prem-kumar-goni-9833a6209)
+- 💼 LinkedIn: [Prem Kumar Goni](https://www.linkedin.com/in/prem-kumar-goni-9a33a6209)
 - 🐙 GitHub: [@premgoni](https://github.com/premgoni)
 - 📧 Email: premkumargoni01@gmail.com
 
