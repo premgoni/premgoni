@@ -43,7 +43,7 @@
 - Data Modeling using Power Pivot
 - Business Insights through DAX
 
-🔗 [View Project Repository](https://github.com/premgoni)
+🔗 [View Project Repository](https://github.com/premgoni/Excel-Sales-Analytics)
 
 ---
 
